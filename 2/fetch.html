@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>XMLHttpRequest</title>
+</head>
+<body>
+
+<h1>Загрузка ФИО через fetch</h1>
+
+<div>
+    ФИО: <span id="name">загрузка...</span>
+</div>
+<script>
+    fetch('/api/name').then(r => r.text()).then(data => {
+        document.getElementById('name').innerText = data;
+    })
+</script>
+
+</body>
+</html>
